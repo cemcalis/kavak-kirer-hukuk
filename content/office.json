@@ -1,0 +1,116 @@
+{
+  "name": "Demo Hukuk",
+  "descriptor": "Hukuk ve Danışmanlık",
+  "email": "office@example.com",
+  "lawyers": [
+    {
+      "id": "demo-lawyer-1",
+      "name": "Örnek Avukat 1",
+      "initials": "OA",
+      "bar": "Örnek Baro",
+      "registration": "DEMO-1",
+      "university": "Örnek Hukuk Fakültesi",
+      "practiceSince": "Örnek",
+      "location": "Antalya",
+      "address": "Örnek Ofis 1",
+      "email": "lawyer1@example.com",
+      "phone": "+90 000 000 00 00",
+      "biography": [
+        "Bu profil yalnızca yazılımın örnek içeriğidir."
+      ]
+    },
+    {
+      "id": "demo-lawyer-2",
+      "name": "Örnek Avukat 2",
+      "initials": "OA",
+      "bar": "Örnek Baro",
+      "registration": "DEMO-2",
+      "university": "Örnek Hukuk Fakültesi",
+      "practiceSince": "Örnek",
+      "location": "Antalya",
+      "address": "Örnek Ofis 2",
+      "email": "lawyer2@example.com",
+      "phone": "+90 000 000 00 00",
+      "biography": [
+        "Bu profil yalnızca yazılımın örnek içeriğidir."
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "title": "Aile Hukuku",
+      "description": "Boşanma, velayet, nafaka ve mal rejimi",
+      "icon": "users"
+    },
+    {
+      "title": "Miras Hukuku",
+      "description": "Mirasçılık, vasiyetname ve miras paylaşımı",
+      "icon": "tree"
+    },
+    {
+      "title": "İş Hukuku",
+      "description": "İş sözleşmeleri ve işçilik alacakları",
+      "icon": "briefcase"
+    },
+    {
+      "title": "Kira Hukuku",
+      "description": "Kira sözleşmeleri, kira bedeli ve tahliye",
+      "icon": "key"
+    },
+    {
+      "title": "Gayrimenkul Hukuku",
+      "description": "Mülkiyet, tapu ve taşınmaz uyuşmazlıkları",
+      "icon": "building"
+    },
+    {
+      "title": "Ceza Hukuku",
+      "description": "Soruşturma, kovuşturma ve ceza yargılaması",
+      "icon": "gavel"
+    },
+    {
+      "title": "Kişisel Verilerin Korunması Hukuku",
+      "description": "Kişisel verilerin işlenmesi ve veri sahibi hakları",
+      "icon": "lock"
+    },
+    {
+      "title": "Tazminat Hukuku",
+      "description": "Maddi ve manevi tazminat uyuşmazlıkları",
+      "icon": "file"
+    },
+    {
+      "title": "Sigorta Hukuku",
+      "description": "Sigorta sözleşmeleri, teminat ve sigorta tazminatı",
+      "icon": "shield"
+    },
+    {
+      "title": "İcra ve İflas Hukuku",
+      "description": "İcra takipleri ve alacak uyuşmazlıkları",
+      "icon": "list"
+    },
+    {
+      "title": "Ticaret Hukuku",
+      "description": "Ticari sözleşmeler ve ticari uyuşmazlıklar",
+      "icon": "handshake"
+    },
+    {
+      "title": "Şirketler Hukuku",
+      "description": "Şirket yapısı, ortaklık ilişkileri ve şirket kararları",
+      "icon": "network"
+    },
+    {
+      "title": "Tüketici Hukuku",
+      "description": "Tüketici sözleşmeleri ve ayıplı mal veya hizmet",
+      "icon": "cart"
+    },
+    {
+      "title": "Vergi Hukuku",
+      "description": "Vergi işlemleri ve vergi uyuşmazlıkları",
+      "icon": "receipt"
+    },
+    {
+      "title": "İdare Hukuku",
+      "description": "İdari işlemler ve idari yargı uyuşmazlıkları",
+      "icon": "landmark"
+    }
+  ]
+}

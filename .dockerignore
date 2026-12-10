@@ -1,0 +1,15 @@
+**/node_modules
+**/.next
+**/dist
+**/*.tsbuildinfo
+**/.DS_Store
+**/*.log
+.git
+.env
+.env.local
+adsız klasör
+adsız klasör
+*.zip
+
+local-media
+yerel-onizleme
